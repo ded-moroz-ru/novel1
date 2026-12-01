@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Политех</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+<div id="game">
+  <div id="bg"></div><div id="bg2"></div><div id="vig"></div>
+  <div id="stage"></div>
+  <div id="choices"></div>
+  <div id="dlg" class="hide"><img id="port" class="hide" alt=""><div id="who"></div><div id="txt"></div><div id="arrow">▼</div></div>
+  <div id="bar" class="hide">
+    <button id="bLog">Лог</button><button id="bSave">Сохранить</button><button id="bLoad">Загрузить</button>
+  </div>
+  <div id="logp" class="hide"></div>
+  <div id="endc" class="hide"><div class="e1">Глава I</div><h2>Первый день</h2><div class="line"></div><div class="e3">Продолжение следует<span>…</span></div><div class="e4">нажмите, чтобы вернуться в меню</div></div>
+  <div id="gal" class="hide"></div><div id="pv" class="hide"></div>
+  <div id="title"><div id="tbg"></div>
+    <h1>Политех</h1>
+    <p>Визуальная новелла · глава 1</p>
+    <input id="name" maxlength="16" placeholder="Имя героя" aria-label="Имя героя">
+    <div id="gender"><button class="chip on" data-g="m">Он</button><button class="chip" data-g="f">Она</button></div>
+    <button class="btn" id="bNew">Новая игра</button>
+    <button class="btn" id="bCont">Продолжить</button>
+    <button class="btn" id="bGal">Иллюстрации</button>
+  </div>
+</div>
+<script src="story.js?v=6"></script>
+<script src="game.js?v=6"></script>
+</body>
+</html>
